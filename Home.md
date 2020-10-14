@@ -1,5 +1,6 @@
 Bienvenido al wiki de Monster-TECG. Este es el primer proyecto programado del segundo semestre del 2020 del curso Algoritmos y Estructuras de Datos I. Los integrantes del grupo de trabajo son Abner Arroyo Quesada y Adolfo Amador Afonso.
 
+##### Table of Contents  
 - [Problema](#problema)
 
 # Problema 
