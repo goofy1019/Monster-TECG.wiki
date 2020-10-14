@@ -1,5 +1,7 @@
 Bienvenido al wiki de Monster-TECG. Este es el primer proyecto programado del segundo semestre del 2020 del curso Algoritmos y Estructuras de Datos I. Los integrantes del grupo de trabajo son Abner Arroyo Quesada y Adolfo Amador Afonso.
 
+- [Problema](#problema)
+
 # Problema 
 Se debe de elaborar un juego de cartas llamado Monster TECG!. Consiste en un juego 1 v 1 donde cada jugador tendrá su propio deck de cartas y el que gana es el primero en bajar la vida del otro a cero. Para poder utilizar cartas y acciones se utiliza "maná", en donde si el maná no es suficiente para una carta, esta no se puede utilizar.
 
