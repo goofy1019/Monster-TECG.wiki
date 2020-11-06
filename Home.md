@@ -21,6 +21,8 @@ Las aplicaciones de ambos jugadores se comunicarán por medio de sockets, implic
 # Diagrama de Clases
 
 # Estructuras de datos desarrolladas
+## Lista Doblemente Enlazada
+Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso de una lista doblemente enlazada. Para ello se definió una clase Nodo que también servirá para la otra estructura de datos, y una clase DLL (doubly linked list) en donde se definen todas las funciones propias de la lista.
 
 # Algoritmos utilizados
 
