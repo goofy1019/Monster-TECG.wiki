@@ -27,9 +27,9 @@ Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso 
 * insertLast(Object data): se inserta nodo al final de la lista.
 * insertAfter(Node prev_Node, Object data): se inserta un nodo después de otro nodo específicado com parámetro.
 * delNode(Object searchValue): se elimina el nodo específicado en el parámetro de la función.
-* delFirst( ): se elimina el primer nodo de la lista.
+* delFirst(  ): se elimina el primer nodo de la lista.
 * printList(Node node): se imprime la lista en consola en ambos recorridos a partir del nodo especificado.
-* printList( ): se imprime en consola la lista de head a último nodo.
+* printList(  ): se imprime en consola la lista de head a último nodo.
 * getNode(int pos): retorna el nodo en la posición especificada.
 
 ### Lista Circular Doblemente Enlazada
@@ -39,13 +39,13 @@ En el caso de la lista circular, se hizo uso de la misma clase nodo que la lista
 * insertAfter(Node prev_Node, Object data): se inserta un nodo después de otro nodo específicado com parámetro.
 * delNode(Object data): se elimina el nodo específicado en el parámetro de la función.
 * getNode(int pos): retorna el nodo en la posición especificada.
-* printList(): se imprime en consola la lista de start a último nodo.
+* printList(  ): se imprime en consola la lista de start a último nodo.
 
 ### Pila
 Siendo adecuada para el "deck", se creó también una pila. Hay varias formas de crear una pila en Java pero lo que se hizo fue interpretarlo como una lista y se utilizó la misma clase nodo que las otras dos estructuras anteriores. Por aparte, se realizó una clase para la pila llamada Stack. En ella se definieron las siguientes funciones:
 * Push(Object data): se inserta nodo a la pila.
-* Pop(): se elimina nodo de pila.
-* Peek(): se obtiene valor del nodo de la pila.
+* Pop(  ): se elimina nodo de pila.
+* Peek(  ): se obtiene valor del nodo de la pila.
 
 
 # Algoritmos utilizados
