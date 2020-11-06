@@ -24,30 +24,29 @@ Las aplicaciones de ambos jugadores se comunicarán por medio de sockets, implic
 ### Lista Doblemente Enlazada
 Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso de una lista doblemente enlazada. Para ello se definió una clase Nodo que también servirá para la otra estructura de datos, y una clase DLL (doubly linked list) en donde se definen todas las funciones propias de la lista. En esta clase de definieron las siguientes funciones:
 * insertFirst(Object data): se inserta un nodo al comienzo de la lista.
-* insertFirstS(String data): se inserta un nodo al comienzo de la lista.
 * insertLast(Object data): se inserta nodo al final de la lista.
-* insertLastS(String data): se inserta nodo al final de la lista.
 * insertAfter(Node prev_Node, Object data): se inserta un nodo después de otro nodo específicado com parámetro.
-* insertAfterS(Node prev_Node, String data): se inserta un nodo después de otro nodo específicado com parámetro.
 * delNode(Object searchValue): se elimina el nodo específicado en el parámetro de la función.
-* delNodeS(String searchValue): se elimina el nodo específicado en el parámetro de la función.
 * delFirst( ): se elimina el primer nodo de la lista.
 * printList(Node node): se imprime la lista en consola en ambos recorridos a partir del nodo especificado.
 * printList( ): se imprime en consola la lista de head a último nodo.
 * getNode(int pos): retorna el nodo en la posición especificada.
 
 ### Lista Circular Doblemente Enlazada
-En el caso de la lista circular, se hizo uso de la misma clase nodo que la lista doblemente enlazada y además se creó su clase propia. En esta clase se definieron las siguientes funciones para la lista circular:
+En el caso de la lista circular, se hizo uso de la misma clase nodo que la lista doblemente enlazada y además se creó su clase propia, CircularList. En esta clase se definieron las siguientes funciones para la lista circular:
 * insertEnd(Object data): se inserta nodo al final de la lista.
-* insertEndC(Carta data): se inserta nodo al final de la lista.
 * insertFirst(Object data): se inserta un nodo al comienzo de la lista.
-* insertFirstC(Carta data): se inserta un nodo al comienzo de la lista.
 * insertAfter(Node prev_Node, Object data): se inserta un nodo después de otro nodo específicado com parámetro.
-* insertAfterC(Node prev_Node, Carta data): se inserta un nodo después de otro nodo específicado com parámetro.
 * delNode(Object data): se elimina el nodo específicado en el parámetro de la función.
-* delNodeC(Carta data): se elimina el nodo específicado en el parámetro de la función.
 * getNode(int pos): retorna el nodo en la posición especificada.
 * printList(): se imprime en consola la lista de start a último nodo.
+
+### Pila
+Siendo adecuada para el "deck", se creó también una pila. Hay varias formas de crear una pila en Java pero lo que se hizo fue interpretarlo como una lista y se utilizó la misma clase nodo que las otras dos estructuras anteriores. Por aparte, se realizó una clase para la pila llamada Stack. En ella se definieron las siguientes funciones:
+* Push(Object data): se inserta nodo a la pila.
+* Pop(): se elimina nodo de pila.
+* Peek(): se obtiene valor del nodo de la pila.
+
 
 # Algoritmos utilizados
 
