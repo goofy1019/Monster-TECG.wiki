@@ -36,6 +36,19 @@ Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso 
 * printList( ): se imprime en consola la lista de head a último nodo.
 * getNode(int pos): retorna el nodo en la posición especificada.
 
+### Lista Circular Doblemente Enlazada
+En el caso de la lista circular, se hizo uso de la misma clase nodo que la lista doblemente enlazada y además se creó su clase propia. En esta clase se definieron las siguientes funciones para la lista circular:
+* insertEnd(Object data): se inserta nodo al final de la lista.
+* insertEndC(Carta data): se inserta nodo al final de la lista.
+* insertFirst(Object data): se inserta un nodo al comienzo de la lista.
+* insertFirstC(Carta data): se inserta un nodo al comienzo de la lista.
+* insertAfter(Node prev_Node, Object data): se inserta un nodo después de otro nodo específicado com parámetro.
+* insertAfterC(Node prev_Node, Carta data): se inserta un nodo después de otro nodo específicado com parámetro.
+* delNode(Object data): se elimina el nodo específicado en el parámetro de la función.
+* delNodeC(Carta data): se elimina el nodo específicado en el parámetro de la función.
+* getNode(int pos): retorna el nodo en la posición especificada.
+* printList(): se imprime en consola la lista de start a último nodo.
+
 # Algoritmos utilizados
 
 # Bugs
