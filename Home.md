@@ -31,9 +31,9 @@ Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso 
 * insertAfterS(Node prev_Node, String data): se inserta un nodo después de otro nodo específicado com parámetro.
 * delNode(Object searchValue): se elimina el nodo específicado en el parámetro de la función.
 * delNodeS(String searchValue): se elimina el nodo específicado en el parámetro de la función.
-* delFirst: se elimina el primer nodo de la lista.
+* delFirst( ): se elimina el primer nodo de la lista.
 * printList(Node node): se imprime la lista en consola en ambos recorridos a partir del nodo especificado.
-* printList(): se imprime en consola la lista de head a último nodo.
+* printList( ): se imprime en consola la lista de head a último nodo.
 * getNode(int pos): retorna el nodo en la posición especificada.
 
 # Algoritmos utilizados
