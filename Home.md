@@ -21,8 +21,20 @@ Las aplicaciones de ambos jugadores se comunicarán por medio de sockets, implic
 # Diagrama de Clases
 
 # Estructuras de datos desarrolladas
-## Lista Doblemente Enlazada
-Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso de una lista doblemente enlazada. Para ello se definió una clase Nodo que también servirá para la otra estructura de datos, y una clase DLL (doubly linked list) en donde se definen todas las funciones propias de la lista.
+### Lista Doblemente Enlazada
+Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso de una lista doblemente enlazada. Para ello se definió una clase Nodo que también servirá para la otra estructura de datos, y una clase DLL (doubly linked list) en donde se definen todas las funciones propias de la lista. En esta clase de definieron las siguientes funciones:
+* insertFirst(Object data): se inserta un nodo al comienzo de la lista.
+* insertFirstS(String data): se inserta un nodo al comienzo de la lista.
+* insertLast(Object data): se inserta nodo al final de la lista.
+* insertLastS(String data): se inserta nodo al final de la lista.
+* insertAfter(Node prev_Node, Object data): se inserta un nodo después de otro nodo específicado com parámetro.
+* insertAfterS(Node prev_Node, String data): se inserta un nodo después de otro nodo específicado com parámetro.
+* delNode(Object searchValue): se elimina el nodo específicado en el parámetro de la función.
+* delNodeS(String searchValue): se elimina el nodo específicado en el parámetro de la función.
+* delFirst: se elimina el primer nodo de la lista.
+* printList(Node node): se imprime la lista en consola en ambos recorridos a partir del nodo especificado.
+* printList(): se imprime en consola la lista de head a último nodo.
+* getNode(int pos): retorna el nodo en la posición especificada.
 
 # Algoritmos utilizados
 
