@@ -19,7 +19,9 @@ Hay 3 tipos de cartas:
 Las aplicaciones de ambos jugadores se comunicarán por medio de sockets, implicando que los eventos son manejados como mensajes entre aplicaciones. Para ello, se debió diseñar un protocolo de comunicaión mediante JSON y luego se debió utilizar Jackson para serializar y deserializar los mensajes. Además, un jugador funciona como anfitrión y el otro como invitado. Luego, para el acceso de los jugadores se debe de manejar un historial de jugadas por medio de una lista doblemente enlazada.
 
 # Diagrama de Clases
+![](https://github.com/Abner2111/Images/blob/master/Diagrama%20de%20Clases_%20Monster%20TECG.png)
 
+link de pdf: https://github.com/Abner2111/Images/blob/master/Diagrama%20de%20Clases_%20Monster%20TECG.png
 # Estructuras de datos desarrolladas
 ### Lista Doblemente Enlazada
 Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso de una lista doblemente enlazada. Para ello se definió una clase Nodo que también servirá para la otra estructura de datos, y una clase DLL (doubly linked list) en donde se definen todas las funciones propias de la lista. En esta clase de definieron las siguientes funciones:
