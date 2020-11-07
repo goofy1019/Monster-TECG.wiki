@@ -50,6 +50,7 @@ Siendo adecuada para el "deck", se creó también una pila. Hay varias formas de
 
 # Algoritmos utilizados
 
+**Enviar cartas y actualizaciones al contrincante**: para enviar cualquier mensaje al contrincante se creó una clase que funciona como un abstract factory. Si se crea con solo un puerto como parametro, se crea un servidor y este crea un socket con una solicitud entrante. Si se crea con un puerto y un ip, se crea un socket. El envio de datos se da por medio de JsonNodes convertidos a String. Cuando se usa una carta, los objetos cartas se transforman a un jsonNode, que a su vez se transforma en un String que es enviado al contrincante. Para actualizar los stats del contrincante, el contrincante, despues de que recibe una carta, crea una objeto UpdatedStats que tiene como atributos los nuevos stats del jugador, este objeto es transformado en un JsonNode y este a su vez en un String que es enviado al contrincante. Cuando el contrincante recibe los datos actualizados, actualiza la pantalla con los nuevos stats. 
 # Bugs
 
 # Lecciones aprendidas
