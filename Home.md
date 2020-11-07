@@ -21,7 +21,7 @@ Las aplicaciones de ambos jugadores se comunicarán por medio de sockets, implic
 # Diagrama de Clases
 ![](https://github.com/Abner2111/Images/blob/master/Diagrama%20de%20Clases_%20Monster%20TECG.png)
 
-link de pdf: https://github.com/Abner2111/Images/blob/master/Diagrama%20de%20Clases_%20Monster%20TECG.png
+link de pdf: https://github.com/Abner2111/Images/blob/master/Diagrama%20de%20Clases_%20Monster%20TECG.pdf
 # Estructuras de datos desarrolladas
 ### Lista Doblemente Enlazada
 Con el fin de ofrecer una solución adecuada al problema planteado, se hizo uso de una lista doblemente enlazada. Para ello se definió una clase Nodo que también servirá para la otra estructura de datos, y una clase DLL (doubly linked list) en donde se definen todas las funciones propias de la lista. En esta clase de definieron las siguientes funciones:
@@ -62,3 +62,7 @@ Siendo adecuada para el "deck", se creó también una pila. Hay varias formas de
 # Bugs
 
 # Lecciones aprendidas
+
+* El uso de archivos Json para envio de datos , e incluso clases de java es muy util y practico
+
+* **Abner**: Aprendí a utilizar eclipse como IDE. Anteriormente solamente utilizaba IntelliJ. Utilicé el marketplace para descarga extensiones, y lo integré con git. A pesar de que aun me parece mas intuitivo IntelliJ, eclipse en una muy buena opción
